@@ -14,7 +14,7 @@
   *{box-sizing:border-box;}
   html,body{margin:0;height:100%;background:var(--紙);color:var(--墨);overflow:hidden;font-family:var(--黑);}
   #deck{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:50% 50%;}
-  .頁{position:absolute;inset:0;padding:150px 110px 150px 150px;display:flex;flex-direction:column;justify-content:flex-end;gap:clamp(8px,2.2vh,26px);
+  .頁{position:absolute;inset:0;padding:120px 110px 120px 150px;display:flex;flex-direction:column;justify-content:space-between;gap:clamp(8px,2.2vh,26px);
       opacity:0;visibility:hidden;transition:opacity .3s;}
   .頁.開{opacity:1;visibility:visible;}
   /* 左側書脊：直書段號 */
@@ -122,7 +122,6 @@
     <table>
       <tr><td>交易準則與風險控制</td><td class="過">過</td></tr>
       <tr><td>交易複盤與決策可歸因</td><td class="過">過</td></tr>
-      <tr><td>策略期望值與穩定性</td><td class="沒過">驗不到，樣本不夠</td></tr>
       <tr><td>12 月 13 日加的分類推薦</td><td class="沒過">還沒找真的人用過</td></tr>
     </table>
     <div class="橫"></div>
@@ -147,6 +146,8 @@
 </script>
 </body>
 </html>
+
+
 
 
 

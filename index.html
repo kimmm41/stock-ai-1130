@@ -14,24 +14,24 @@
   *{box-sizing:border-box;}
   html,body{margin:0;height:100%;background:var(--紙);color:var(--墨);overflow:hidden;font-family:var(--黑);}
   #deck{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:50% 50%;}
-  .頁{position:absolute;inset:0;padding:96px 110px 96px 150px;display:flex;flex-direction:column;
+  .頁{position:absolute;inset:0;padding:150px 110px 150px 150px;display:flex;flex-direction:column;justify-content:flex-end;gap:clamp(8px,2.2vh,26px);
       opacity:0;visibility:hidden;transition:opacity .3s;}
   .頁.開{opacity:1;visibility:visible;}
   /* 左側書脊：直書段號 */
   .脊{position:absolute;left:66px;top:96px;bottom:96px;width:44px;border-right:1px solid var(--線);
-      display:flex;flex-direction:column;justify-content:space-between;align-items:center;}
-  .脊 .num{font-family:var(--明);font-size:56px;line-height:1;color:var(--朱);}
+      display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding-bottom:10px;}
+  .頁::after{content:"";position:absolute;left:150px;right:110px;bottom:72px;height:1px;background:var(--線);}\n  .脊 .num{font-family:var(--明);font-size:96px;line-height:1;color:var(--朱);}
   .脊 .vert{writing-mode:vertical-rl;font-size:15px;letter-spacing:6px;color:var(--灰);font-family:var(--明);}
   .趕{position:absolute;right:110px;top:96px;font-size:13px;letter-spacing:3px;color:var(--淡);}
   h1{font-family:var(--明);font-size:116px;line-height:1.18;margin:0 0 30px;letter-spacing:2px;font-weight:700;}
   h2{font-family:var(--明);font-size:100px;line-height:1.25;margin:0 0 28px;letter-spacing:2px;font-weight:700;}
   .副{font-size:22px;letter-spacing:5px;color:var(--朱);margin:0 0 22px;}
   .句{font-family:var(--明);font-size:64px;line-height:1.55;margin:0;letter-spacing:1px;}
-  .中{font-size:42px;line-height:1.85;color:#3b372f;margin:0 0 16px;max-width:1150px;}
+  .中{font-size:42px;line-height:1.9;color:#3b372f;margin:0 0 28px;max-width:1250px;}
   .小{font-size:18px;line-height:1.8;color:var(--灰);margin:0;}
   .朱{color:var(--朱);}
   .引{font-family:var(--明);font-size:44px;line-height:1.65;margin:0 0 30px;padding-left:26px;border-left:2px solid var(--朱);max-width:1220px;}
-  .橫{height:1px;background:var(--線);margin:32px 0;}
+  .橫{height:1px;background:var(--線);margin:46px 0;}
   /* 數字牆 */
   .數字牆{display:flex;gap:70px;align-items:baseline;margin:6px 0 26px;}
   .數字牆 div{display:flex;flex-direction:column;}
@@ -147,6 +147,10 @@
 </script>
 </body>
 </html>
+
+
+
+
 
 
 

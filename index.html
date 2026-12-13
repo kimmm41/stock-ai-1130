@@ -31,7 +31,6 @@
   .小{font-size:18px;line-height:1.8;color:var(--灰);margin:0;}
   .朱{color:var(--朱);}
   .引{font-family:var(--明);font-size:36px;line-height:1.65;margin:0 0 30px;padding-left:26px;border-left:2px solid var(--朱);max-width:1220px;}
-  .引 span{display:block;font-family:var(--黑);font-size:14px;letter-spacing:3px;color:var(--淡);margin-bottom:12px;}
   .橫{height:1px;background:var(--線);margin:32px 0;}
   /* 數字牆 */
   .數字牆{display:flex;gap:70px;align-items:baseline;margin:6px 0 26px;}
@@ -61,7 +60,7 @@
   <section class="頁">
     <div class="脊"><div class="num">01</div></div>
     <h1 style="font-size:132px;white-space:nowrap">股票AI決策助手</h1>
-    <p class="句" style="font-size:50px;max-width:1340px">用 AI 抓資料、給出證據和停損停利點，自己再檢查一次<br>最後要不要買，<span class="朱">由我決定</span>。</p>
+    <p class="句" style="font-size:50px;max-width:1340px">用 AI 抓資料、給出證據和停損停利點，自己再檢查一次。<br>最後要不要買，<span class="朱">由我決定</span>。</p>
     <div class="橫"></div>
     
   </section>
@@ -69,8 +68,9 @@
   <section class="頁">
     <div class="脊"><div class="num">02</div></div>
     <p class="副">我為什麼做這件事</p>
-    <p class="引">我想用 AI 來做跟股票有關的事，幫忙決定什麼時候進場、什麼時候出場，用來做投資。</p>
-    <p class="引">只有我能決定的事，是最後要不要買進由我決定。</p>
+    <p class="引" style="font-size:32px;color:#4a453c;border-left:2px solid var(--線);font-family:var(--黑)">我想用 AI 來做跟股票有關的事，幫忙決定什麼時候進場、什麼時候出場，用來做投資。</p>
+    <div style="height:1px;background:var(--線);margin:34px 0 30px;max-width:1150px"></div>
+    <p class="引" style="font-size:52px;border-left:6px solid var(--朱);padding-left:32px">只有我能決定的事，<br>是最後要不要買進<span class="朱">由我決定</span>。</p>
     
   </section>
 
@@ -78,7 +78,7 @@
     <div class="脊"><div class="num">03</div></div>
     <p class="副">我替誰、要做到什麼</p>
     <h2>第一位客人<br>是我自己。</h2>
-    <p class="中">像他那樣的人：想投資，卻不知道從哪裡判斷。</p>
+    <p class="中">像我這樣的人：想投資，卻不知道從哪裡判斷。</p>
     <div class="橫"></div>
     
   </section>
@@ -88,7 +88,7 @@
     <p class="副">怎麼做出來、怎麼送到客人手上</p>
     <div class="流">
       <div class="塊"><b>N1 抓資料</b><small>價格、營運、法人</small></div><div class="箭">→</div>
-      <div class="塊"><b>N2 分析</b><small>進場點、理由、目標價</small></div><div class="箭">→</div>
+      <div class="塊"><b>N2 分析</b><small>進場點、證據、停損停利</small></div><div class="箭">→</div>
       <div class="塊"><b>N3 自檢</b><small>擋掉前後矛盾</small></div><div class="箭">→</div>
       <div class="塊"><b>N4 我決定</b><small>要不要買，我說了算</small></div>
     </div>
@@ -102,6 +102,7 @@
 
   <section class="頁">
     <div class="脊"><div class="num">05</div></div>
+    <p class="副">公司運作</p>
     <div class="影片"><video src="公司在運作.mp4" controls playsinline muted></video></div>
     
   </section>
